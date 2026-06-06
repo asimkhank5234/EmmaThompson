@@ -38,7 +38,7 @@ export default function WhyChooseUs() {
         
         {/* Section Title */}
         <div className="max-w-3xl mx-auto text-center mb-16">
-          <p className="text-xs text-emerald-400 font-mono uppercase tracking-widest font-semibold bg-emerald-950/65 border border-emerald-900/40 px-3/5 py-1 rounded-full inline-block">
+          <p className="text-xs text-emerald-400 font-mono uppercase tracking-widest font-semibold bg-emerald-950/65 border border-emerald-900/40 px-3.5 py-1 rounded-full inline-block">
             The Patient Advantage
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-white font-medium tracking-tight mt-4">

@@ -32,7 +32,7 @@ export default function AboutUs() {
       scrubs: 'Prinstine White scrubs (Left)',
       desc: 'Oversees luxury clinical sanitation protocols, physical mapping scans, and patient stress-reduction programs. Ensures unmatched workspace comfort.',
       achievements: ['Certified Dental Sedation Guide', '99% Comfort Rating'],
-      color: 'border-sky-500/40 text-sky-450 bg-slate-900/45',
+      color: 'border-sky-500/40 text-sky-400 bg-slate-900/45',
       image: 'https://images.unsplash.com/photo-1579684389782-64d84b5e905d?auto=format&fit=crop&q=80&w=350&h=350'
     }
   ];

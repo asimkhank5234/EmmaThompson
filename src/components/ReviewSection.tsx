@@ -111,14 +111,14 @@ export default function ReviewSection() {
                 <button
                   key={cs.id}
                   onClick={() => setActiveCase(cs.id)}
-                  className={`p-4 rounded-xl text-left border transition-all duration-300 ${
+                  className={`p-2 sm:p-3 md:p-4 rounded-xl text-center lg:text-left border transition-all duration-300 ${
                     activeCase === cs.id
                       ? 'bg-emerald-950/40 border-emerald-500/40 text-emerald-400 shadow-lg'
                       : 'bg-slate-950/30 border-slate-900/60 text-slate-400 hover:bg-slate-900 hover:text-slate-200'
                   }`}
                 >
-                  <div className="flex items-center justify-between">
-                    <span className="font-serif text-sm sm:text-base font-semibold block sm:inline">
+                  <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-1">
+                    <span className="font-serif text-xs sm:text-sm md:text-base font-semibold block">
                       {cs.name}
                     </span>
                     <span className="hidden lg:inline text-[9px] font-mono px-2 py-0.5 rounded bg-slate-950/80 border border-slate-800 text-slate-400">

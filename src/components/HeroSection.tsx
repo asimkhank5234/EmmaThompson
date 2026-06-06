@@ -218,7 +218,7 @@ export default function HeroSection({ onScrollToConsultation, vibe, setVibe }: H
               </div>
 
               {/* Floating Badge (Nurtured approach badge) */}
-              <div className="absolute -top-4 -right-4 bg-emerald-500 text-slate-950 border-4 border-slate-950 rounded-2xl p-3 flex flex-col items-center justify-center shadow-lg transform rotate-6 hover:rotate-0 transition-all duration-300">
+              <div className="absolute -top-4 right-0 sm:-right-4 bg-emerald-500 text-slate-950 border-4 border-slate-950 rounded-2xl p-3 flex flex-col items-center justify-center shadow-lg transform rotate-6 hover:rotate-0 transition-all duration-300">
                 <span className="block font-serif text-lg font-bold leading-none">100%</span>
                 <span className="block text-[9px] font-mono font-bold uppercase tracking-widest text-slate-800 text-center">Pure Luxury</span>
               </div>

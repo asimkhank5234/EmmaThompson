@@ -248,7 +248,7 @@ export default function HobbiesAesthetic() {
                             animationDelay: randomDelays[i],
                             animationDuration: isPlaying ? '0.8s' : '0s'
                           }}
-                          className={`w-0.75 bg-emerald-400 rounded-full transition-all ${heights[i]} ${
+                          className={`w-1 bg-emerald-400 rounded-full transition-all ${heights[i]} ${
                             isPlaying ? 'animate-pulse' : ''
                           }`}
                         ></span>

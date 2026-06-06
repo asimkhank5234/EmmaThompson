@@ -94,7 +94,7 @@ export default function Navigation({ activeSection, setActiveSection }: Navigati
           </div>
 
           {/* Desktop Navigation Link Tabs */}
-          <div className="hidden md:flex items-center space-x-1 lg:space-x-2">
+          <div className="hidden lg:flex items-center space-x-1 lg:space-x-2">
             {menuItems.map((item) => (
               <button
                 key={item.id}
@@ -134,7 +134,7 @@ export default function Navigation({ activeSection, setActiveSection }: Navigati
           </div>
 
           {/* Mobile menu button */}
-          <div className="flex md:hidden items-center space-x-2">
+          <div className="flex lg:hidden items-center space-x-2">
             <a
               href={personalDetails.facebookUrl}
               target="_blank"
@@ -158,7 +158,7 @@ export default function Navigation({ activeSection, setActiveSection }: Navigati
 
       {/* Mobile Menu Panel */}
       {isOpen && (
-        <div className="md:hidden px-4 pt-2 pb-4 space-y-1 bg-slate-900 border-b border-slate-800 animate-in fade-in slide-in-from-top-4 duration-200">
+        <div className="lg:hidden px-4 pt-2 pb-4 space-y-1 bg-slate-900 border-b border-slate-800 animate-in fade-in slide-in-from-top-4 duration-200">
           <div className="grid grid-cols-1 gap-1.5 pt-2">
             {menuItems.map((item) => (
               <button
