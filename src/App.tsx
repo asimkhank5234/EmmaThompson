@@ -2,6 +2,9 @@ import { useState, useEffect } from 'react';
 import Navigation from './components/Navigation';
 import HeroSection from './components/HeroSection';
 import AboutAndProfessional from './components/AboutAndProfessional';
+import AboutUs from './components/AboutUs';
+import WhyChooseUs from './components/WhyChooseUs';
+import ReviewSection from './components/ReviewSection';
 import HobbiesAesthetic from './components/HobbiesAesthetic';
 import ConsultationWizard from './components/ConsultationWizard';
 import Footer from './components/Footer';
@@ -13,7 +16,7 @@ export default function App() {
   // Dynamic Scroll Monitoring to highlight current nav tab
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['about', 'experience', 'hobbies', 'consultation'];
+      const sections = ['about', 'experience', 'about-us', 'why-choose-us', 'reviews-gallery', 'hobbies', 'consultation'];
       const scrollPosition = window.scrollY + 120; // safe threshold
 
       for (const section of sections) {
@@ -71,6 +74,15 @@ export default function App() {
 
         {/* Professional timeline & credentials side-by-side with personal card */}
         <AboutAndProfessional />
+
+        {/* About Our Elite Practice Practice - Team Profiles */}
+        <AboutUs />
+
+        {/* Strategic Patient Advantages */}
+        <WhyChooseUs />
+
+        {/* Patient Reviews Segment containing high-fidelity visual cases */}
+        <ReviewSection />
 
         {/* Passions Bento Grid (Bookshelf, Travel Cards, Live Acoustic Jukebox) */}
         <HobbiesAesthetic />

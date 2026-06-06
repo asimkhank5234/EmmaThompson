@@ -41,6 +41,9 @@ export default function Navigation({ activeSection, setActiveSection }: Navigati
   const menuItems = [
     { id: 'about', label: 'Biography' },
     { id: 'experience', label: 'Professional' },
+    { id: 'about-us', label: 'About Us' },
+    { id: 'why-choose-us', label: 'Why Us' },
+    { id: 'reviews-gallery', label: 'Transformations' },
     { id: 'hobbies', label: 'Hobbies & Interests' },
     { id: 'consultation', label: 'Smile Assistant' },
   ];
